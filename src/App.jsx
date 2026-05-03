@@ -11,9 +11,10 @@ import {
   Stethoscope,
   TrendingUp,
   Wrench,
-  Zap,
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+
+const companyLogo = "/avlokai-logo.png";
 
 const automations = [
   {
@@ -240,8 +241,8 @@ function Header({ active }) {
     <header className="fixed left-0 right-0 top-0 z-40 px-4 pt-4">
       <nav className="mx-auto flex max-w-7xl items-center justify-between rounded-full border border-white/70 bg-white/55 px-4 py-3 shadow-glass backdrop-blur-2xl">
         <a href={`#/${active.id}`} className="group flex items-center gap-3 rounded-full focus-ring">
-          <span className="grid h-10 w-10 place-items-center rounded-full bg-slate-950 text-white shadow-lg shadow-slate-900/20">
-            <Zap className="h-5 w-5" aria-hidden="true" />
+          <span className="brand-logo-frame">
+            <img src={companyLogo} alt="AvlokAI logo" className="brand-logo" />
           </span>
           <span className="font-display text-lg font-extrabold tracking-tight">AvlokAI</span>
         </a>
